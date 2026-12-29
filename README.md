@@ -3,5 +3,10 @@
 ![User Login Activity Diagram](activity-login.png.drawio.png)
 
 
+[Group Lab Report](LAB_REPORT.md)
+
+
+
+
 https://github.com/edlawitdemesachew-creator/my-first-repo.git
 
